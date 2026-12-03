@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "greencorridorsbdi",
+  "name": "GreenCorridorsBDI",
+  "description": "Model to simulate the effect of green corridors on the conservation of big mammals - modelled using BDI scheme.",
+  "authors": [
+    {
+      "name": "Daniele Proverbio",
+      "orcid": "0000-0002-0122-479X"
+    }
+  ],
+  "thematics": [
+    "Toy model / teaching",
+    "Ecology & environment"
+  ],
+  "keywords": [
+    "Ecology",
+    "Green corridor",
+    "BDI"
+  ],
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/daniele-proverbio/GreenCorridorsBDI/tree/main",
+  "citation": "Daniele Proverbio, \"Proof-of-concept BDI modeling of green corridors for wildlife protection\", DOI: Proof-of-concept BDI modeling of green corridors for wildlife protection",
+  "submitted_by": "daniele-proverbio",
+  "maintainers": [],
+  "issue": 5,
+  "created_at": "2026-12-01T17:07:39Z",
+  "updated_at": "2026-12-01T17:07:39Z",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "gama_version": "2025.06",
+      "format": "zip",
+      "url": "https://github.com/daniele-proverbio/GreenCorridorsBDI/archive/refs/tags/v1.0.zip",
+      "sha256": "11d9dc064aac47658ec95a6f0f445bfc35e9a799fb5cdcd3abfc0375c5464209",
+      "size": 119939,
+      "added_at": "2026-12-01T17:07:39Z",
+      "issue": 5,
+      "changelog": null,
+      "main_model": "GreenCorridorsBDI-1.0/models/corridors_blood.gaml",
+      "gaml_files": [
+        "GreenCorridorsBDI-1.0/models/corridors.gaml",
+        "GreenCorridorsBDI-1.0/models/corridors_blood.gaml"
+      ],
+      "experiments": [
+        {
+          "file": "GreenCorridorsBDI-1.0/models/corridors.gaml",
+          "name": "Ecological_corridor",
+          "type": "gui"
+        },
+        {
+          "file": "GreenCorridorsBDI-1.0/models/corridors_blood.gaml",
+          "name": "Ecological_corridor",
+          "type": "gui"
+        }
+      ],
+      "validation": {
+        "image": "gamaplatform/gama:2025.06.4",
+        "date": "2026-12-01T17:07:40Z",
+        "result": "compiled"
+      },
+      "status": "available",
+      "status_reason": null,
+      "status_changed_at": null
+    }
+  ]
+}
