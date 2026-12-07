@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "pest-hunting-game",
+  "name": "Pest hunting game",
+  "description": "Modelling insect interactions in rice crops and applying pesticides effectively for optimal results on the GAMA platform",
+  "authors": [
+    {
+      "name": "Rattanak Seth",
+      "affiliation": "CADT & ACROSS Lab, Thuyloi University/IRD"
+    },
+    {
+      "name": "Lucile Delatouche",
+      "affiliation": "CIRAD, UPRA AIDA, Royal University of Agriculture"
+    },
+    {
+      "name": "Mathilde Sester",
+      "affiliation": "CIRAD, UPR AIDA, Institute of Technology of Cambodia"
+    },
+    {
+      "name": "Alexis Drogoul",
+      "affiliation": "UMI 209 UMMISCO, ACROSS Lab, Thuyloi University/IRD"
+    },
+    {
+      "name": "Sovuthy Cheab",
+      "affiliation": "CADT"
+    }
+  ],
+  "thematics": [
+    "Toy model / teaching"
+  ],
+  "keywords": [
+    "Agent-based Modelling",
+    "GAMA Platform",
+    "Rice Paddies",
+    "Insect Interaction",
+    "Pesticide Applications"
+  ],
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/RattanakSeth/pest_hunting_game",
+  "citation": null,
+  "submitted_by": "RattanakSeth",
+  "maintainers": [],
+  "issue": 7,
+  "created_at": "2026-12-07T15:16:52Z",
+  "updated_at": "2026-12-07T15:16:52Z",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "gama_version": "2025.06",
+      "format": "zip",
+      "url": "https://github.com/RattanakSeth/pest_hunting_game/releases/download/v1.0.0/pest_hunting_game-v1.0.0.zip",
+      "sha256": "aba5c77afdd43bedf86785f2d5636a482731336b4ed7604d8cc5018ff4e0d456",
+      "size": 350229,
+      "added_at": "2026-12-07T15:16:52Z",
+      "issue": 7,
+      "changelog": null,
+      "main_model": "pest_hunting_game/models/pestHunting_second_model.gaml",
+      "gaml_files": [
+        "pest_hunting_game/models/insects/insect_interaction.gaml",
+        "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+        "pest_hunting_game/models/pestHunting.gaml",
+        "pest_hunting_game/models/pestHunting_second_model.gaml",
+        "pest_hunting_game/models/pestHunting_third_model.gaml",
+        "pest_hunting_game/models/shapefile_soc_trang.gaml"
+      ],
+      "experiments": [
+        {
+          "file": "pest_hunting_game/models/insects/insect_interaction.gaml",
+          "name": "Base",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_interaction.gaml",
+          "name": "Insect Simulation",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Base",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Experiment",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "No Treatment",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Treatment every week",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Only 1st Week",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Batch None",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Batch every week",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Batch once per cycle",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/insects/insect_simulation_on_grid_2.1.gaml",
+          "name": "Batch pest arrived",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting.gaml",
+          "name": "Basic",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Base",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Experiment",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "No Treatment",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Treatment All",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Only 1st Week",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Run 4 Simulations",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Batch None",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Batch every week",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Batch once per cycle",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Batch pest arrived",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_second_model.gaml",
+          "name": "Batch Twice Treatment",
+          "type": "batch"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_third_model.gaml",
+          "name": "Base",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/pestHunting_third_model.gaml",
+          "name": "Ex",
+          "type": "gui"
+        },
+        {
+          "file": "pest_hunting_game/models/shapefile_soc_trang.gaml",
+          "name": "RunMe",
+          "type": "gui"
+        }
+      ],
+      "validation": {
+        "image": "gamaplatform/gama:2025.06.4",
+        "date": "2026-12-07T15:16:53Z",
+        "result": "compiled"
+      },
+      "status": "available",
+      "status_reason": null,
+      "status_changed_at": null
+    }
+  ]
+}
